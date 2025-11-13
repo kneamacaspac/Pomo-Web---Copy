@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sage Pomo</title>
+    <link rel="icon" type="image/png" href="assets/witchHatIcon.png">
+    <script src="javascripts/timer.js" defer></script>
+    <script src="javascripts/picnQuote.js" defer></script>
+    <script src="javascripts/calendar.js" defer></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com"> 
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kodchasan:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="calendarStyle.css">
+</head>
+
+<body>
+  <h1 id="Title">Sage Pomodoro</h1>
+
+  <div class="navbar" id="navigbar">
+    <div class="navbar" id="notesButton"></div>
+    <div class="navbar" id="customButton"></div>
+    <div class="navbar" id="musicButton"></div>
+    <div class="navbar" id="cameraButton"></div>
+    <div class="navbar" id="settingsButton"></div>
+  </div>
+
+  <div class="pomoContainer">
+    <div id="editTimerButton"><object type="image/svg+xml" data="assets/buttonsSvg/pen.svg"></object></div>
+      <object id="pomoSvg" type="image/svg+xml" data="assets/pomoContainer.svg"></object>
+      <div id="pomoTxt"></div>
+      <div class="pomoButtons">
+        <div id="resetButton"><object type="image/svg+xml" data="assets/buttonsSvg/resetButton.svg"></object></div>
+        <div id="playButton"><object type="image/svg+xml" data="assets/buttonsSvg/playButton.svg"></object></div>
+        <div id="addButton"><object type="image/svg+xml" data="assets/buttonsSvg/addButton.svg"></object></div>
+      </div>
+  </div>
+
+  <div class="editTimerPanel">
+    <div id="closeButton"></div>
+    <h3 id="editTimerTitle">Edit Pomodor Timer</h3>
+    <div id="numInputContainer">
+      <input id="focusInput" type="number">
+      <input id="shortInput" type="number">
+      <input id="longInput" type="number">
+    </div>
+    <div id="inputLabelContainer">
+        <div>Focus</div>
+        <div>Short Break</div>
+        <div>Long Break</div>
+      </div>
+      <div id="saveTimerButton">save</div>
+  </div>
+
+  <div class="folderBg">
+    <object id="poly" type="image/svg+xml" data="assets/polyF.svg"></object>
+    <div class="pomoModeButtons">
+        <div id="focusModeButton">
+          Focus
+          <label><input type="radio" name="mode" value="focus"></label>
+        </div>
+        <div id="shortBModeButton">
+          Short Break
+          <label><input type="radio" name="mode" value="short"></label>
+        </div>
+        <div id="longBModeButton">
+          Long Break
+          <label><input type="radio" name="mode" value="long"></label>
+        </div>
+    </div>
+  </div>
+  <div id="customedDiv">
+    <div id="customContent">“You don’t have to be great to start, but you have to start to be great.” — Zig Ziglar</div>
+  </div>
+  <div id="photoContainer">
+    <img id="imgInPhotoCon" src="assets/cat.jpg">
+    <div id="editPhotoCon">Edit</div>
+  </div>
+
+  <div class="musicPlayer" id="mpContainer"></div>
+
+  <div id="time">01:47</div>
+
+  <object id="clockIcon" type="image/svg+xml" data="assets/clockIcon.svg"></object>
+
+  <div class="calendar" id="cal">
+    <div class="header"></div>
+  </div>
+
+  <div class="calendar">
+  <div class="calendar-header">
+    <button id="prevMonth">&#8249;</button>
+    <h3 id="monthYear"></h3>
+    <button id="nextMonth">&#8250;</button>
+  </div>
+  <div class="calendar-weekdays">
+    <div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div><div>Sun</div>
+  </div>
+  <div class="calendar-days" id="calendarDays"></div>
+</div>
+
+</body>
+</html>
